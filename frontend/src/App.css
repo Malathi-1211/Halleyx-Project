@@ -1,0 +1,56 @@
+const modalBox = {
+  background: "#fff",
+  width: "800px",
+  margin: "40px auto",
+  padding: 20,
+  borderRadius: 10
+};
+
+const header = {
+  display: "flex",
+  justifyContent: "space-between",
+  alignItems: "center"
+};
+
+const closeBtn = {
+  cursor: "pointer",
+  fontSize: 18
+};
+
+const section = {
+  marginTop: 20,
+  marginBottom: 10
+};
+
+const grid = {
+  display: "grid",
+  gridTemplateColumns: "1fr 1fr",
+  gap: 12
+};
+
+const input = {
+  padding: 10,
+  border: "1px solid #ccc",
+  borderRadius: 5
+};
+
+const footer = {
+  display: "flex",
+  justifyContent: "flex-end",
+  gap: 10,
+  marginTop: 20
+};
+
+const cancelBtn = {
+  padding: "8px 16px",
+  border: "1px solid green",
+  background: "white",
+  color: "green"
+};
+
+const submitBtn = {
+  padding: "8px 16px",
+  background: "green",
+  color: "white",
+  border: "none"
+};
